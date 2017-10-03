@@ -1,6 +1,6 @@
 # How to generate the RDP polygon
 
-<img src="../image/RDP_polygon_example.gif" width="1000">
+<img src="image/RDP_polygon_example.gif" width="1000">
   
 Basically we are using the two existing points (in this case, the starting and end points of a path) to 
 generate two pairs of points, each pair shares certain same distance, say $\epsilon$, to the existing points. 
@@ -21,7 +21,7 @@ We can use two steps to transform $(x_1,y_1)$ and $(x_2,y_2)$ onto X axis.
 
 Let $d = \sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$, the transformation results in two points $(-d,0)$ and $(d,0)$. Then the polygon points for them can be easily found: $(-\frac{d}{2},-\frac{\epsilon}{2}), (-\frac{d}{2},\frac{\epsilon}{2})$ and $(\frac{d}{2},-\frac{\epsilon}{2}), (\frac{d}{2},\frac{\epsilon}{2})$.
 
-<img src="../image/RDP_polygon_generation.gif" width="600">
+<img src="image/RDP_polygon_generation.gif" width="600">
 
 ## Reverse Transformation
 
