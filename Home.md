@@ -11,7 +11,7 @@ We can first think about the problem of transforming (panning and rotation which
 
 ## Two-step Transformation
 
-We can use two steps to transform _(x_1,y_1)^_ and $(x_2,y_2)$ onto X axis.
+We can use two steps to transform *(x_1,y_1)* and $(x_2,y_2)$ onto X axis.
 
 1. Panning: $[(x_1,y_1),(x_2,y_2)] \rightarrow [(\frac{x_1-x_2}{2},\frac{y_1-y_2}{2}),(\frac{x_2-x_1}{2},\frac{y_2-y_1}{2})]$
 
